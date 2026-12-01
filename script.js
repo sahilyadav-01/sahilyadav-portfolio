@@ -47,7 +47,7 @@ function closeWelcome() {
   clearTimeout(welcomeTimer);
   welcomeScreen.classList.add('is-leaving');
   document.body.classList.remove('intro-active');
-  setTimeout(() => welcomeScreen.remove(), 600);
+  setTimeout(() => welcomeScreen.remove(), 900);
 }
 
 if (welcomeScreen && !isLighthouse && !hasDirectHash) {

@@ -115,9 +115,11 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet"
     href="https://fonts.googleapis.com/css2?family=Caveat:wght@500&family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap">
-  <link rel="stylesheet" href="styles.css">
-  <link rel="stylesheet" href="refined.css">
-  <script src="script.js?v=2" defer></script>
+  <link rel="stylesheet" href="styles.css?v=3">
+  <link rel="stylesheet" href="refined.css?v=3">
+  <script>try{var t=localStorage.getItem('portfolio-theme');if(t==='light'||t==='dark'){document.documentElement.dataset.theme=t;var m=document.querySelector('meta[name="theme-color"]');if(m)m.content=t==='light'?'#fafbfe':'#0c0d10';}}catch(e){}</script>
+  <noscript><style>body.intro-active{overflow:auto}#welcome-screen{display:none!important}</style></noscript>
+  <script src="script.js?v=3" defer></script>
 </head>
 
 <body class="intro-active" id="top">
@@ -405,9 +407,9 @@
     <div class="footer-meta">
       <span>© <span id="year">2026</span> Sahil Yadav. All rights reserved.</span>
       <nav class="legal-links" aria-label="Legal navigation">
-        <a href="privacy.html">Privacy Policy</a>
+        <a href="/privacy">Privacy Policy</a>
         <span class="legal-divider" aria-hidden="true">·</span>
-        <a href="terms.html">Terms of Service</a>
+        <a href="/terms">Terms of Service</a>
       </nav>
     </div>
     <a class="back-to-top" href="#top">Back to top</a>
